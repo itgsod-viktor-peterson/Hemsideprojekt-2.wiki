@@ -10,5 +10,10 @@ Min kund är föräldrarna och eleverna på skolan "Tungelsta skola". Det är en
 
 Hemsidan kommer användas utav eleverna och föräldrarna på tungelsta skola, sen även folk som kanske vill börja där och letar information om sidan. Därav får den två målgrupper, en för eleverna mellan 13-16 år sen även en för föräldrar mellan 35-50 år cirka. Elev målgruppen söker en kanske lite "flashig" design, som fortfarande är simpel och funktionelig. Föräldrarna söker endast simplicitet och funktionalitet efter vad dem söker, designen ska inte vara för mycket samt kanske så spelar den inte änns nån roll.
 
+Finns en tredje submålgrupp i samma ålder som föräldrar, för de som funderar att skicka sina elever elever till skolan för att börja. Dessa söker en bra bild av skolan med mycket information. Designen ska förmodligen vara stilren och funktionerlig efter denna målgrupps förväntningar.
+
 ## Personas 
 
+Hemsidan är gjord för de två målgrupperna föräldrar och elever huvudsaklingen, men sedan finns det en liten sub målgrupp för de som funderar att börja där. Eleverna vill kunna se uppkommande uppgifter, betyg för uppgifterna, schema samt medelanden ifrån lärare. Föräldrarna vill kunna se betyg, schema, medelanden ifrån lärare sen information från skola (telefonnummer etc, kontakt grundligen) Föräldrarna som söker en skola att skicka sina elever till vill kunna se bilder på skolan, veta om lärare, information samt kanske även schema för klasserna.
+
+## Scenarios
