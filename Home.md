@@ -17,3 +17,5 @@ Finns en tredje submålgrupp i samma ålder som föräldrar, för de som fundera
 Hemsidan är gjord för de två målgrupperna föräldrar och elever huvudsaklingen, men sedan finns det en liten sub målgrupp för de som funderar att börja där. Eleverna vill kunna se uppkommande uppgifter, betyg för uppgifterna, schema samt medelanden ifrån lärare. Föräldrarna vill kunna se betyg, schema, medelanden ifrån lärare sen information från skola (telefonnummer etc, kontakt grundligen) Föräldrarna som söker en skola att skicka sina elever till vill kunna se bilder på skolan, veta om lärare, information samt kanske även schema för klasserna.
 
 ## Scenarios
+
+### Scenario 1:
