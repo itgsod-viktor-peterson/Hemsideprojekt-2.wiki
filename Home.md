@@ -19,3 +19,13 @@ Hemsidan är gjord för de två målgrupperna föräldrar och elever huvudsaklin
 ## Scenarios
 
 ### Scenario 1:
+
+En elev i årskurs 6 har precis börjat på skolan. Han har inte hunnit lära sig schemat och hade tidigare under veckan sitt första prov i matte för året. Han vill snabbt kolla när han slutar, för han måste springa till bussen när skolan slutar, och samtidigt så är han nyfiken på vilket betyg han fick på provet. Han går då in på sidan och hittar information för sina frågor på samma sida, där han endast behöver öppna båda i olika tabs.
+
+### Scenario 2:
+
+En elev är ute väldigt ofta, och när han väl är hemma sitter han endast och spelar. Detta gör att elevens föräldrar blir väldigt oroliga, så de vill gå in och se hans betyg på tidigare uppgifter samt kommande uppgifter för att få eleven att plugga. 
+
+### Scenario 3:
+
+En förälder letar efter en skola för sin son. De vill ha en skola där lärare samt skolan i helhet känns bekväm för dem. Då går de in på skolan där de ser information om skolan, sen även information om alla lärare
