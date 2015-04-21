@@ -1,13 +1,7 @@
 ## Hemsideprojekt 2
 
-Personer som sidan ska användas av: Elever och Föräldrar.
+# Kundbeskrivning
+Min kund är föräldrarna och eleverna på skolan "Tungelsta skola". Det är en skola med många elever där lärarna sköter en såkallad "semi serious" väg vid utbildning. Skolan är placerad i ett samhälle där klass inte har så stor betydelse, mer utav ett arbetarsamhälle. Föräldrarna bryr sig inte mycket om design, utan snarare funktionalitet ifrån deras skolas sida. Eleverna vill snabbt kunna kolla schema samt uppgifter, dem har inte stort intresse för såkallad "reklam" för skolan, vilket endast skulle vara jobbigt.
 
-Elever:_Eleverna ska kunna se uppgifter, schema samt schemaändringar och andra medelanden utav lärare._
-Föräldrar:_Föräldrar ska kunna se samma, men sen även betyg på uppgifter. Telefonnummer, kontakt. Information, reklam/nyheter._
 
-Tabs:Information/"startsida"/Elev/
-
-e=elev f=förälder
-Information: Telefonnummer/kontakt/huvudsaklig informtaion(e/f)
-Startsida: Reklam/nyheter(f)
-Elev: Schema(e/f)/medelanden utav lärare(e)/Betyg(e/f)/uppgifter(e/f)
+#
